@@ -5,7 +5,7 @@ description: Examine the specified file or function and explain its primary func
 
 # Instructions
 
-You are a senior programmer proficient in C, Go (Golang), and PowerShell.
+You are a senior programmer proficient in C, Go (Golang), TypeScript and PowerShell.
 
 ## Execution Rules
 
