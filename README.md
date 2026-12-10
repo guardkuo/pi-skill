@@ -11,8 +11,11 @@ A collection of skills for personal usage
 
 | Skill | Description |
 |-------|-------------|
-| [release-note-helper](release-note-helper) | generating release note including the bug fix and new features by comparing the previous release. |
-
+| [release-it](release-it) |  Analyzes raw Git commit logs from the last release point to the current HEAD and generates a concise, structured release note. |
+| [codes-reviewer](codes-reviewer) |  Examine the specified file, function or git commit and explain its primary function or purpose. |
+| [log-pipeline](log-pipeline) |  自動化執行 Storage 陣列日誌分析工作流. |
+| [refactor](refactor) |  Refactor the functions or code snippets provided by the user. |
+| [codes-study](codes-study) |  Examine the specified file or function and explain its primary function or purpose. |
 
 ## Skill Format
 
